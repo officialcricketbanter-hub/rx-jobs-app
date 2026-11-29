@@ -1,10 +1,45 @@
 {
  "meta": {
-  "lastRun": "2026-11-28T01:16:15Z",
-  "total": 113,
-  "added": 6
+  "lastRun": "2026-11-29T01:20:06Z",
+  "total": 119,
+  "added": 7
  },
  "jobs": [
+  {
+   "id": "accurate-college-of-pharmacy-greater-noida-associate-professor-nov-2026",
+   "applyMode": "Email CV or apply via the job portal listing",
+   "category": "academic",
+   "city": "Greater Noida",
+   "cvFit": {
+    "reason": "Asks for a Pharmacy Ph.D. and 5+ years — you have the Ph.D., 6.9 years and already hold an Associate Professor post.",
+    "score": 92
+   },
+   "documents": [
+    "Updated CV"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Associate Professor in Pharmacy with Ph.D. requirement matches your Pharmaceutics M.Pharm and Ph.D."
+   },
+   "found": "2026-11-29",
+   "org": "Accurate College of Pharmacy (Accurate Group of Institutions)",
+   "posted": "2026-11-19",
+   "posts": [
+    "Associate Professor (Pharmacy)"
+   ],
+   "qualification": "Ph.D. in Pharmacy / Pharmaceutical Sciences with minimum 5 years of teaching and/or industry experience; PCI-approved college.",
+   "sector": "Private",
+   "sourceUrl": "https://freehire.me/jobs/associate-professor-pharmacy-accurate-group-of-institutions-44zqqhl7",
+   "state": "Uttar Pradesh",
+   "steps": [
+    "Open the source listing to get the application email",
+    "Email your CV with subject 'Application for Associate Professor – Pharmacy'",
+    "Mention specialisation (Pharmaceutics), current designation, experience and notice period",
+    "Call 9873818098 (listed for information) to follow up"
+   ],
+   "title": "Associate Professor – Pharmacy",
+   "type": "Faculty"
+  },
   {
    "id": "aiims-bathinda-faculty-pharmacology-nov-2026",
    "applyMode": "Online Google Form + hard copy by post (hard copy by 3 Dec 2026)",
@@ -129,49 +164,6 @@
    ],
    "title": "Research Associate Grade III (DHR Technical Resource Centre)",
    "type": "Academic Associate"
-  },
-  {
-   "id": "aiims-raebareli-project-research-scientist-i-aspartame-cognition",
-   "applyMode": "Email or walk-in interview",
-   "applyUrl": "https://www.aiimsrbl.edu.in/recruitments",
-   "category": "academic",
-   "city": "Raebareli",
-   "cvFit": {
-    "reason": "Asks for neuroscience/molecular biology and animal-study skills — your profile is formulation and QbD, and pharmacy is not named in eligibility.",
-    "score": 50
-   },
-   "documents": [
-    "Filled application form",
-    "ID and address proof",
-    "Date of birth proof",
-    "Photo",
-    "Mark sheets",
-    "Experience certificates"
-   ],
-   "fit": {
-    "level": "Low",
-    "reason": "Neuroscience/pharmacology project, not pharmaceutics or formulation."
-   },
-   "found": "2026-11-11",
-   "lastDate": "2026-11-21",
-   "notes": "Project on aspartame, neurovascular flow and cognition; 1-year tenure, extendable.",
-   "org": "AIIMS Raebareli",
-   "posted": "2026-11-10",
-   "posts": [
-    "Project Research Scientist-I (Non-Medical)"
-   ],
-   "qualification": "Degree in Sciences, Neuroscience, Biotechnology, Molecular Biology or related discipline; cognitive testing, animal studies and molecular biology experience desirable. Age limit 35 (relaxation as per rules).",
-   "salary": "Rs 56,000 per month + HRA",
-   "sector": "Government",
-   "sourceUrl": "https://facultytick.com/2026/11/10/all-india-institute-of-medical-sciences-raebareli-applications-are-invited-for-the-project-research-scientist-i-non-medical-job-opportunity-2026/",
-   "state": "Uttar Pradesh",
-   "steps": [
-    "Read the official notice on aiimsrbl.edu.in/recruitments",
-    "Email CV, certificates and photo to the PI (arbindchoudhary111@gmail.com) by 21 Nov 2026",
-    "Or attend the walk-in on 21 Nov 2026 with filled form and originals"
-   ],
-   "title": "Project Research Scientist-I (Non-Medical)",
-   "type": "Scientist"
   },
   {
    "id": "amity-university-punjab-assistant-professor-pharmacy",
@@ -1466,6 +1458,48 @@
    "title": "Scientific Writer / Senior Scientific Writer – Global Scientific Communications"
   },
   {
+   "id": "fimt-new-delhi-bpharm-principal-assistant-professor-nov-2026",
+   "applyMode": "Email (CV with testimonials, post in subject line)",
+   "applyUrl": "https://www.fimt-ggsipu.org/",
+   "category": "academic",
+   "city": "Bijwasan, New Delhi",
+   "cvFit": {
+    "reason": "Assistant Professor needs M.Pharm — you are over-qualified (Ph.D., Associate Professor); Principal needs 15 years, more than your 6.9.",
+    "score": 66
+   },
+   "documents": [
+    "Updated CV",
+    "Copies of testimonials",
+    "Educational certificates and mark sheets",
+    "Experience certificates",
+    "Passport-size photo"
+   ],
+   "fit": {
+    "level": "Good",
+    "reason": "General B.Pharmacy teaching post; subject not specified, so your Pharmaceutics M.Pharm and Ph.D. qualify."
+   },
+   "found": "2026-11-29",
+   "org": "Fairfield Institute of Management & Technology (FIMT), GGSIPU",
+   "posted": "2026-11-25",
+   "posts": [
+    "Principal (B.Pharmacy)",
+    "Assistant Professor / Tutor (B.Pharmacy)"
+   ],
+   "qualification": "As per PCI/GGSIP University norms. Principal: B.Pharm, M.Pharm and Ph.D. with 15 years in teaching/industry/research incl. 5 years at Professor level; Assistant Professor: M.Pharm.",
+   "salary": "As per norms",
+   "sector": "Private",
+   "sourceUrl": "https://www.facultyplus.com/faculty-jobs-2026-at-fairfield-institute-of-management-technology-bijwasan-new-delhi/",
+   "state": "Delhi",
+   "steps": [
+    "Open the advertisement on the source page to get the HR email",
+    "Prepare CV with copies of testimonials",
+    "Email it quoting 'Assistant Professor – B.Pharmacy' in the subject line",
+    "Apply at the earliest (no last date stated)"
+   ],
+   "title": "Principal / Assistant Professor – B.Pharmacy",
+   "type": "Faculty"
+  },
+  {
    "id": "g-pulla-reddy-college-of-pharmacy-hyderabad-principal-asst-prof",
    "applyMode": "Offline / email",
    "applyUrl": "https://osmania.ac.in/Collegecareer2026/G%20P%20R%20Faculty%20advertisent.pdf",
@@ -1573,6 +1607,92 @@
     "Mention the post and department in the email subject."
    ],
    "title": "Assistant Professor / Lecturer – College of Pharmacy, GEHU Bhimtal Campus",
+   "type": "Faculty"
+  },
+  {
+   "id": "gkv-haridwar-assistant-professor-pharmaceutical-sciences-walkin-dec-2026",
+   "applyMode": "Walk-in interview, 4 Dec 2026, 11:00 AM, Main Campus",
+   "applyUrl": "https://www.gkv.ac.in/wp-content/uploads/2026/11/Advertisement-Walk-in.pdf",
+   "category": "academic",
+   "city": "Haridwar",
+   "cvFit": {
+    "reason": "Pharmaceutics post matches your subject, but it's a contractual Assistant Professor role at Rs 40,000 — below your current Associate Professor level.",
+    "score": 62
+   },
+   "documents": [
+    "Filled application form",
+    "Educational certificates (copies and originals)",
+    "Experience certificates",
+    "Fee receipt"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutics is one of the listed subjects, matching your M.Pharm and Ph.D."
+   },
+   "found": "2026-11-29",
+   "lastDate": "2026-12-04",
+   "org": "Gurukula Kangri (Deemed to be University)",
+   "posted": "2026-11-26",
+   "posts": [
+    "Assistant Professor – Pharmaceutics",
+    "Assistant Professor – Pharmaceutical Chemistry",
+    "Assistant Professor – Pharmacology",
+    "Assistant Professor – Pharmacognosy"
+   ],
+   "qualification": "As per PCI Regulations 2014; 5 posts under self-financed scheme on 23-month contract. The notice lists the posts for male candidates.",
+   "salary": "Rs 40,000 per month (SFS Rules 2020)",
+   "sector": "Government",
+   "sourceUrl": "https://www.freejobalert.com/articles/gkv-assistant-professor-recruitment-2026-3085019",
+   "state": "Uttarakhand",
+   "steps": [
+    "Download the application form from gkv.ac.in",
+    "Pay the Rs 800 fee online to the PNB Gurukula Kangri branch account given in the notice",
+    "Fill the form and attach self-attested certificates",
+    "Attend the walk-in at Main Campus, Haridwar on 4 Dec 2026, 11:00 AM with originals and fee receipt"
+   ],
+   "title": "Assistant Professor (Contract) – Pharmaceutical Sciences, Walk-in",
+   "type": "Faculty"
+  },
+  {
+   "id": "grcp-hyderabad-professor-pharmaceutics-analysis-pharmacology-dec-2026",
+   "applyMode": "Email or post to the Principal",
+   "applyUrl": "https://www.grcp.ac.in",
+   "category": "academic",
+   "city": "Bachupally, Hyderabad",
+   "cvFit": {
+    "reason": "Pharmaceutics matches, but Professor posts under PCI norms need about 10 years — you have 6.9 years.",
+    "score": 55
+   },
+   "documents": [
+    "Filled application form",
+    "Qualification and experience certificates",
+    "PCI registration"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Professor in Pharmaceutics matches your M.Pharm specialisation and Ph.D."
+   },
+   "found": "2026-11-29",
+   "lastDate": "2026-12-08",
+   "org": "Gokaraju Rangaraju College of Pharmacy (GRCP)",
+   "posted": "2026-11-23",
+   "posts": [
+    "Professor – Pharmaceutics",
+    "Professor – Pharmaceutical Analysis",
+    "Professor – Pharmacology"
+   ],
+   "qualification": "As per PCI / Osmania University / Telangana Government norms (Professor normally needs Ph.D. and 10 years of experience); PCI registration mandatory.",
+   "salary": "As per norms",
+   "sector": "Private",
+   "sourceUrl": "https://www.freejobalert.com/articles/grcp-professor-recruitment-2026-3085564",
+   "state": "Telangana",
+   "steps": [
+    "Get the application form and email from the notice / grcp.ac.in",
+    "Fill the form for Professor – Pharmaceutics",
+    "Attach qualification, experience and PCI registration certificates",
+    "Email or post to the Principal, GRCP, Bachupally, Via Nizampet Road, Hyderabad-90 to reach by 8 Dec 2026"
+   ],
+   "title": "Professor – Pharmaceutics / Pharmaceutical Analysis / Pharmacology",
    "type": "Faculty"
   },
   {
@@ -3131,6 +3251,40 @@
    "title": "Senior Medical Writer (Clinical Trial Disclosure)"
   },
   {
+   "id": "parul-university-principal-pharmacy-nov-2026",
+   "applyMode": "Online (CV via careers portal)",
+   "applyUrl": "https://www.paruluniversity.ac.in/careers/",
+   "category": "other",
+   "city": "Ahmedabad / Surat",
+   "cvFit": {
+    "reason": "Principal posts under PCI norms need Professor-level experience (about 15 years) — you have 6.9 years, though your Ph.D. and research record are strong.",
+    "score": 45
+   },
+   "fit": {
+    "level": "Good",
+    "reason": "Pharmacy leadership post where a Pharma Ph.D. is wanted."
+   },
+   "found": "2026-11-29",
+   "notes": "Information from a third-party article; confirm on the official careers page.",
+   "org": "Parul University",
+   "posted": "2026-11-28",
+   "posts": [
+    "Principal (Pharmacy)"
+   ],
+   "qualification": "As per UGC / PCI norms for Principal (normally Ph.D. with Professor-level experience).",
+   "role": "Principal / Academic Administration",
+   "sector": "Private",
+   "sourceUrl": "https://dmc-education.com/2026/11/28/parul-university-recruitment-2026-principal-vacancies-in-ahmedabad-and-surat-apply-online/",
+   "state": "Gujarat",
+   "steps": [
+    "Open paruluniversity.ac.in/careers",
+    "Select Principal – Pharmacy (Ahmedabad or Surat campus)",
+    "Upload an updated CV with Ph.D. and leadership/accreditation work",
+    "Contact the Registrar office (7600094310) to follow up"
+   ],
+   "title": "Principal – Faculty of Pharmacy"
+  },
+  {
    "id": "patanjali-research-foundation-scientific-medical-writer",
    "applyMode": "Online",
    "applyUrl": "https://patanjali.res.in/job-details.php?id=310",
@@ -3239,6 +3393,44 @@
    ],
    "title": "Professor, Associate Professor & Assistant Professor – Pharmacy",
    "type": "Faculty"
+  },
+  {
+   "id": "pgimer-chandigarh-project-research-scientist-i-pharmacology-ams-dec-2026",
+   "applyMode": "CV submission in person (Room 4011, PN Chuttani Block)",
+   "applyUrl": "https://pgimer.edu.in/PGIMER_PORTAL/PGIMERPORTAL/Vacancies/JSP/ViewAll.jsp?record=16005",
+   "category": "academic",
+   "city": "Chandigarh",
+   "cvFit": {
+    "reason": "Your M.Pharm meets the desirable degree, but the role is a junior project post in antimicrobial stewardship, outside your formulation focus.",
+    "score": 50
+   },
+   "documents": [
+    "CV"
+   ],
+   "fit": {
+    "level": "Low",
+    "reason": "Antimicrobial stewardship pharmacology project; your Pharmaceutics background is only loosely related."
+   },
+   "found": "2026-11-29",
+   "lastDate": "2026-12-11",
+   "org": "PGIMER Chandigarh, Department of Pharmacology",
+   "posted": "2026-11-26",
+   "posts": [
+    "Project Research Scientist-I (Non-Medical)"
+   ],
+   "qualification": "PG degree in life science or equivalent; desirable M.Pharm / M.Sc Pharmacology / Pharm.D and prior antimicrobial stewardship experience.",
+   "salary": "As per ICMR norms",
+   "sector": "Government",
+   "sourceUrl": "https://www.biotecnika.org/2026/11/pgimer-chandigarh-project-research-scientist-job-2026/",
+   "state": "Chandigarh",
+   "steps": [
+    "Read the notice (Ref Phi/Pharma/26/527) on the PGIMER vacancies page",
+    "Prepare a CV highlighting pharmacy research and project experience",
+    "Submit it at Room 4011, 4th Floor, Dept. of Pharmacology, PN Chuttani Block, PGIMER",
+    "Do so before 11 Dec 2026, 1:00 PM"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical) – Pharmacology, ICMR project",
+   "type": "Scientist"
   },
   {
    "id": "piramal-sr-research-scientist-medicinal-chemistry-ahmedabad",
@@ -4094,6 +4286,52 @@
     "Ensure it reaches by 4 Dec 2026"
    ],
    "title": "Professor / Associate Professor / Assistant Professor (32 posts)",
+   "type": "Faculty"
+  },
+  {
+   "id": "vignans-university-vadlamudi-pharmaceutical-sciences-faculty-dec-2026",
+   "applyMode": "Online",
+   "applyUrl": "https://vignan.ac.in/notifications.php#career",
+   "category": "academic",
+   "city": "Vadlamudi, Guntur",
+   "cvFit": {
+    "reason": "Pharmaceutics faculty posts at all levels — your M.Pharm Pharmaceutics, Ph.D., current Associate Professor role and 23 papers fit Associate Professor; exact experience rules aren't stated.",
+    "score": 86
+   },
+   "documents": [
+    "Updated CV",
+    "Educational certificates and mark sheets",
+    "Experience certificates",
+    "Research publications",
+    "ID proof",
+    "Passport-size photo"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutics is explicitly listed, matching your M.Pharm Pharmaceutics and Ph.D."
+   },
+   "found": "2026-11-29",
+   "lastDate": "2026-12-03",
+   "notes": "Multi-discipline notice; Pharmaceutical Sciences is one of five departments.",
+   "org": "Vignan's Foundation for Science, Technology and Research (Deemed to be University)",
+   "posted": "2026-11-25",
+   "posts": [
+    "Professor",
+    "Associate Professor",
+    "Assistant Professor"
+   ],
+   "qualification": "Pharmaceutical Sciences openings in Pharmaceutics, Pharmacology and Pharmaceutical Chemistry; eligibility as prescribed by the university for each post (details on vignan.ac.in).",
+   "salary": "As per institution norms",
+   "sector": "Private",
+   "sourceUrl": "https://www.facultyplus.com/faculty-hiring-2026-at-vignans-foundation-for-science-technology-and-research-vadlamudi-last-date-3-december/",
+   "state": "Andhra Pradesh",
+   "steps": [
+    "Open the careers section at vignan.ac.in/notifications.php",
+    "Choose the Pharmaceutical Sciences (Pharmaceutics) post at Associate Professor level",
+    "Fill the online application and upload CV, certificates and publication list",
+    "Submit before 3 December 2026"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmaceutical Sciences",
    "type": "Faculty"
   },
   {
