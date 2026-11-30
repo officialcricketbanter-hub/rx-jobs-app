@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastRun": "2026-11-29T01:20:06Z",
-  "total": 119,
-  "added": 7
+  "lastRun": "2026-11-30T01:17:07Z",
+  "total": 120,
+  "added": 3
  },
  "jobs": [
   {
@@ -87,6 +87,48 @@
    "type": "Faculty"
   },
   {
+   "id": "aiims-bhopal-mru-research-scientist-ii-scientist-c-non-medical-dec-2026",
+   "applyMode": "Online Google Form; written/skill test and interview on 18 Dec 2026 at AIIMS Bhopal",
+   "applyUrl": "https://www.aiimsbhopal.edu.in/AIIMSFiles/career/jonUnderProject/Download/Advertisement_Form_28112026.pdf",
+   "category": "academic",
+   "city": "Bhopal",
+   "cvFit": {
+    "reason": "Asks for PG + 3 years or a Ph.D. — you have the Ph.D., 3 years as a DST-SERB JRF and 23 papers; check the 40-year age limit and the unit's research area.",
+    "score": 78
+   },
+   "documents": [
+    "Printed application form",
+    "Original certificates",
+    "One set of self-attested photocopies"
+   ],
+   "fit": {
+    "level": "Good",
+    "reason": "Non-medical Scientist C accepts a Ph.D., which you have; research area is not specified."
+   },
+   "found": "2026-11-30",
+   "lastDate": "2026-12-12",
+   "notes": "No application fee. Subject of the MRU post not stated; check the PDF.",
+   "org": "AIIMS Bhopal",
+   "posted": "2026-11-28",
+   "posts": [
+    "Research Scientist-II (Scientist C) Non-Medical",
+    "Research Scientist-I (Scientist B) Non-Medical"
+   ],
+   "qualification": "RS-II: PG degree (incl. integrated PG) with 3 years post-qualification experience, or Ph.D. RS-I: PG degree. Age limit 28–40 years as listed. DHR-funded MRU, 12 months contract initially.",
+   "salary": "RS-II Rs 67,000 + HRA; RS-I Rs 56,000 + HRA",
+   "sector": "Government",
+   "sourceUrl": "https://indiangovtjobs.co.in/aiims-bhopal-research-scientist-ii-scientist-c-non-medical-recruitment-2026/",
+   "state": "Madhya Pradesh",
+   "steps": [
+    "Download and read the official advertisement PDF from AIIMS Bhopal",
+    "Fill the Google Form (https://forms.gle/GwTX85vXfvaZT42Q8) by 12 Dec 2026, 5 PM",
+    "Print the filled form",
+    "Attend the test/interview on 18 Dec 2026 from 10 AM at AIIMS Bhopal with originals and one set of self-attested copies"
+   ],
+   "title": "Research Scientist-II (Scientist C, Non-Medical) – Multi-Disciplinary Research Unit",
+   "type": "Scientist"
+  },
+  {
    "id": "aiims-bhubaneswar-project-research-scientist-i-pharmacology-depression",
    "applyMode": "Google Form by 24 Nov 2026, then walk-in interview on 27 Nov 2026 at Dept. of Pharmacology, AIIMS Bhubaneswar",
    "applyUrl": "https://forms.gle/5AoBfqKonA5ZnksF6",
@@ -164,6 +206,42 @@
    ],
    "title": "Research Associate Grade III (DHR Technical Resource Centre)",
    "type": "Academic Associate"
+  },
+  {
+   "id": "aiims-new-delhi-jpnatc-project-research-scientist-i-non-medical-dec-2026",
+   "applyMode": "Online via QR code in the notice",
+   "applyUrl": "https://www.aiims.edu/images/pdf/recruitment/advertisement/JPNATC-26-11-26.pdf",
+   "category": "academic",
+   "city": "New Delhi",
+   "cvFit": {
+    "reason": "Only a PG degree is needed, so you are eligible, but it is an entry project post on a clinical neuro topic and the 35-year age cap may apply to you.",
+    "score": 45
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "Clinical TBI project is outside pharmaceutics, though your PG + Ph.D. meet the eligibility."
+   },
+   "found": "2026-11-30",
+   "lastDate": "2026-12-10",
+   "notes": "Clinical neuroscience project; junior project-scientist level.",
+   "org": "AIIMS New Delhi (JPNATC, Neuroanaesthesiology)",
+   "posted": "2026-11-25",
+   "posts": [
+    "Project Research Scientist-I (Non-Medical)"
+   ],
+   "qualification": "Postgraduate degree (incl. integrated PG); for Engineering/IT/CS a four-year graduate degree. Age up to 35 years. ICMR project I-2051 on recovery of consciousness after severe traumatic brain injury, 3-year tenure.",
+   "salary": "Rs 56,000 + 30% HRA per month",
+   "sector": "Government",
+   "sourceUrl": "https://www.freejobalert.com/articles/aiims-recruitment-2026-project-research-scientist-3084759",
+   "state": "Delhi",
+   "steps": [
+    "Open the official AIIMS notice PDF",
+    "Scan the QR code in the notice to reach the application form",
+    "Submit the form with your CV before 10 Dec 2026",
+    "Wait for shortlisting; no TA/DA for interview"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical) – ICMR TBI project",
+   "type": "Scientist"
   },
   {
    "id": "amity-university-punjab-assistant-professor-pharmacy",
@@ -2428,49 +2506,6 @@
    "type": "Faculty"
   },
   {
-   "id": "klr-pharmacy-college-palvancha-faculty-walkin-nov-2026",
-   "applyMode": "Walk-in interview (Sun 22 Nov 2026, 10:00 AM) or email resume",
-   "category": "academic",
-   "city": "Palvancha, Bhadradri Kothagudem",
-   "cvFit": {
-    "reason": "PCI-norm faculty posts with no subject named — your Ph.D., 6.9 years and Associate Professor rank fit an Associate Professor slot, but the walk-in is far away in Telangana at short notice.",
-    "score": 72
-   },
-   "documents": [
-    "Updated resume",
-    "Educational certificates and mark sheets",
-    "Experience certificates",
-    "Passport-size photo"
-   ],
-   "fit": {
-    "level": "Good",
-    "reason": "General pharmacy faculty drive; Pharmaceutics is not named but your M.Pharm Pharmaceutics and Ph.D. suit any core faculty post."
-   },
-   "found": "2026-11-20",
-   "lastDate": "2026-11-22",
-   "notes": "Engineering posts in the same ad. Specialisations are not listed.",
-   "org": "KLR Pharmacy College (KLR Group of Institutions)",
-   "posted": "2026-11-19",
-   "posts": [
-    "Principal",
-    "Professor",
-    "Associate Professor",
-    "Assistant Professor"
-   ],
-   "qualification": "As per AICTE / PCI norms; subjects not specified.",
-   "salary": "As per AICTE / PCI norms",
-   "sector": "Private",
-   "sourceUrl": "https://www.facultyplus.com/academic-careers-2026-at-klr-group-of-institutions-bhadradri-kothagudem/",
-   "state": "Telangana",
-   "steps": [
-    "Attend the walk-in on Sunday 22 Nov 2026 at 10:00 AM at KLR Pharmacy Campus, Contractors Colony, Palvancha",
-    "Carry CV, certificates, experience letters and a photo",
-    "If unable to attend, email your resume (addresses on the facultyplus page) or call 9989372551 / 8096951481"
-   ],
-   "title": "Principal / Professor / Associate Professor / Assistant Professor – Walk-in",
-   "type": "Faculty"
-  },
-  {
    "id": "kota-college-of-pharmacy-assoc-asst-prof",
    "applyMode": "Email CV to kcpkota@gmail.com",
    "applyUrl": "https://www.pharmatutor.org/content/september-2026/kota-college-of-pharmacy-announces-associate-and-assistant-professor-recruitment",
@@ -2551,51 +2586,6 @@
     "Apply within 10 days of the 17 Nov 2026 notification; shortlisted candidates are contacted by email (phone +91 90039 66566)."
    ],
    "title": "Professor / Associate Professor / Assistant Professor – Pharmacy (Pharmaceutics, Pharmacognosy, Pharmacology, Chemistry, Pharmacy Practice)",
-   "type": "Faculty"
-  },
-  {
-   "id": "lnct-vidhyapeeth-university-indore-pharmacy-faculty-nov-2026",
-   "applyMode": "Walk-in interview on 14–15 Nov 2026 (10 am–4 pm), or email/post resume within 10 days of the advertisement",
-   "applyUrl": "https://www.lnctvu.ac.in",
-   "category": "academic",
-   "city": "Indore",
-   "cvFit": {
-    "reason": "Asks for PCI/UGC norms with industry experience preferred — your Ph.D., 6.9 years, current Associate Professor role and 23 papers fit Associate Professor; subject isn't specified.",
-    "score": 80
-   },
-   "documents": [
-    "Updated resume/CV",
-    "Educational certificates and mark sheets",
-    "Experience certificates",
-    "Recent passport-size photograph"
-   ],
-   "fit": {
-    "level": "Good",
-    "reason": "Open pharmacy posts at all levels; subject not specified, so your M.Pharm Pharmaceutics and Ph.D. fit Associate Professor generally."
-   },
-   "found": "2026-11-13",
-   "lastDate": "2026-11-22",
-   "notes": "Last date is approximate: the ad says 'within 10 days' of 12 Nov 2026. Walk-in dates 14–15 Nov 2026. Salary depends on qualification and experience.",
-   "org": "LNCT Vidhyapeeth University",
-   "posted": "2026-11-12",
-   "posts": [
-    "Director/Principal (Pharmacy)",
-    "Professor",
-    "Associate Professor",
-    "Assistant Professor"
-   ],
-   "qualification": "As per UGC and other regulatory body (PCI) norms; industrial experience highly preferred. Pharmacy is one of the listed departments for all teaching posts.",
-   "sector": "Private",
-   "sourceUrl": "https://www.facultyplus.com/academic-recruitment-2026-at-lnct-vidhyapeeth-university-indore/",
-   "state": "Madhya Pradesh",
-   "steps": [
-    "Attend the walk-in at LNCT Vidhyapeeth University, Sewakunj Hospital, Kanadia, Indore – 452016 on 14 or 15 Nov 2026, 10 am–4 pm",
-    "If you can't attend, email or post your resume within 10 days of the ad (get the email from the official notice QR code or lnctvu.ac.in)",
-    "Mention the post (Associate Professor – Pharmacy / Pharmaceutics) in the subject line",
-    "Carry originals and copies of all documents",
-    "For queries call 7509060378"
-   ],
-   "title": "Director/Principal, Professor, Associate Professor & Assistant Professor (Pharmacy) – Walk-in",
    "type": "Faculty"
   },
   {
@@ -3750,6 +3740,43 @@
     "Submit by 5 Dec 2026; shortlisted candidates are contacted by email"
    ],
    "title": "Professor / Associate Professor / Assistant Professor – Pharmaceutics and other subjects",
+   "type": "Faculty"
+  },
+  {
+   "id": "sharda-university-agra-professor-pharmacy-nov-2026",
+   "applyMode": "Online (HRMates form / QR code on poster)",
+   "applyUrl": "https://app.hrmates.com/Index.aspx?Form=JobOpenings&Company=t%2fsDnstRGs8%3d&Source=5&uIds=15491&Vacancy=1783&Unit=16358&Location=88487",
+   "category": "academic",
+   "city": "Agra",
+   "cvFit": {
+    "reason": "Professor posts under PCI norms usually need about 10 years incl. 5 as Associate Professor — you have 6.9 years total and recently became Associate Professor, so this is a stretch.",
+    "score": 50
+   },
+   "fit": {
+    "level": "Good",
+    "reason": "Open pharmacy specialisation fits your M.Pharm Pharmaceutics + Ph.D., but the Professor level asks for more seniority."
+   },
+   "found": "2026-11-30",
+   "lastDate": "2026-11-30",
+   "notes": "Closes today (30 Nov 2026). Number of posts and specialisation not stated.",
+   "org": "Sharda University Agra",
+   "posted": "2026-10-30",
+   "posts": [
+    "Professor (Pharmacy)"
+   ],
+   "qualification": "Ph.D. in Pharmacy in a relevant specialisation meeting regulatory norms; experience as per PCI regulations and university recruitment guidelines (PCI norms for Professor usually mean 10 years incl. 5 as Associate Professor).",
+   "salary": "Competitive, as per university standards",
+   "sector": "Private",
+   "sourceUrl": "https://www.agra.sharda.ac.in/about/career",
+   "state": "Uttar Pradesh",
+   "steps": [
+    "Open the Sharda University Agra careers page",
+    "Click the Professor (Pharmacy) opening or scan the QR code",
+    "Fill the HRMates online form and upload your CV",
+    "Apply today — the window closes on 30 Nov 2026",
+    "Optionally email careers@agra.sharda.ac.in to confirm receipt"
+   ],
+   "title": "Professor (Pharmacy) – Sharda School of Pharmacy",
    "type": "Faculty"
   },
   {
