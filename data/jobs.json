@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastRun": "2026-11-30T01:17:07Z",
-  "total": 120,
-  "added": 3
+  "lastRun": "2026-12-01T01:14:41Z",
+  "total": 119,
+  "added": 1
  },
  "jobs": [
   {
@@ -1578,48 +1578,6 @@
    "type": "Faculty"
   },
   {
-   "id": "g-pulla-reddy-college-of-pharmacy-hyderabad-principal-asst-prof",
-   "applyMode": "Offline / email",
-   "applyUrl": "https://osmania.ac.in/Collegecareer2026/G%20P%20R%20Faculty%20advertisent.pdf",
-   "category": "academic",
-   "city": "Mehdipatnam, Hyderabad",
-   "cvFit": {
-    "reason": "Assistant Professor needs M.Pharm per PCI — you exceed it with a Ph.D. and 6.9 years; the Principal post usually needs about 15 years, which you don't yet have.",
-    "score": 72
-   },
-   "documents": [
-    "Application with biodata",
-    "Passport-size photo",
-    "Qualification certificates",
-    "Experience certificates"
-   ],
-   "fit": {
-    "level": "Good",
-    "reason": "General pharmacy faculty posts with subject unspecified — your M.Pharm Pharmaceutics and Ph.D. meet the Assistant Professor route; Principal needs longer senior experience."
-   },
-   "found": "2026-11-15",
-   "lastDate": "2026-11-23",
-   "notes": "Advertised in Sakshi (Hyderabad) on 13 November 2026; number of vacancies per post not stated.",
-   "org": "G. Pulla Reddy College of Pharmacy (Autonomous)",
-   "posted": "2026-11-13",
-   "posts": [
-    "Professor & Principal",
-    "Assistant Professor"
-   ],
-   "qualification": "Professor & Principal: M.Pharm with Ph.D. and other conditions per PCI/UGC norms. Assistant Professor: M.Pharm, Pharm.D or Pharm.D (PB) per PCI/UGC norms. Subjects not specified.",
-   "sector": "Private",
-   "sourceUrl": "https://www.freejobalert.com/articles/gprcp-recruitment-2026-principal-professor-3081226",
-   "state": "Telangana",
-   "steps": [
-    "Read the official notification (Osmania University college careers page)",
-    "Write the application on plain paper with detailed biodata and a passport-size photo",
-    "Enclose copies of qualification, eligibility and experience certificates",
-    "Submit at the college office in Mehdipatnam or by email to the college by 23 November 2026"
-   ],
-   "title": "Professor & Principal; Assistant Professors",
-   "type": "Faculty"
-  },
-  {
    "id": "galgotias-university-pharmacy-faculty-greater-noida",
    "applyMode": "Email",
    "applyUrl": "https://www.galgotiasuniversity.edu.in/p/current-openings",
@@ -2941,6 +2899,42 @@
    "type": "Scientist"
   },
   {
+   "id": "niper-guwahati-project-scientist-i-non-clinical-icmr-tocilizumab-dec-2026",
+   "applyMode": "Online (Google Form); selection by interview",
+   "applyUrl": "https://forms.gle/igbzbtEX97rnhzHs7",
+   "category": "academic",
+   "city": "Guwahati",
+   "cvFit": {
+    "reason": "Wants a pharmacology/immunology background for a 1-year project post; you have a Ph.D. and many SCI papers but in pharmaceutics, and the role sits below your Associate Professor level.",
+    "score": 50
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "Asks for Pharmacology/Toxicology or life-science PG; your M.Pharm is in Pharmaceutics, so eligibility as 'equivalent' is uncertain."
+   },
+   "found": "2026-12-01",
+   "lastDate": "2026-12-15",
+   "notes": "ICMR-funded project on Tocilizumab; the post is project-based and tilted toward pharmacology/immunology.",
+   "org": "NIPER Guwahati",
+   "posted": "2026-11-30",
+   "posts": [
+    "Project Scientist-I (Non-Clinical)"
+   ],
+   "qualification": "First-class PG (incl. integrated PG) in Pharmacology & Toxicology, Life Sciences, Biotechnology, Molecular Biology, Immunology, Zoology or equivalent with 1 year experience, OR second-class PG with Ph.D. in these areas; at least one SCI-indexed publication mandatory. Max age 40 (Gen/EWS) as on 2026-12-15.",
+   "salary": "Rs 56,000 per month + 20% HRA (1-year contract, extendable by 1 year)",
+   "sector": "Government",
+   "sourceUrl": "https://www.niperguwahati.ac.in/DOC/RECRUITMENT/PROJECT-POSITONS/PS-I-Hindi-Advt_301126.pdf",
+   "state": "Assam",
+   "steps": [
+    "Read Advt NIPERG/Project-Rectt./2026/14 on niperguwahati.ac.in",
+    "Check that your PG subject is accepted as equivalent to the listed disciplines",
+    "Fill the Google Form with your details and SCI publications before 15 Dec 2026",
+    "Attend the interview if shortlisted"
+   ],
+   "title": "Project Scientist-I (Non-Clinical), ICMR project GAP-173",
+   "type": "Scientist"
+  },
+  {
    "id": "niper-mohali-research-associate-iii-pharmacy-practice-advt-31-2026",
    "applyMode": "Offline hard copy by post/courier/hand + scanned PDF by email",
    "applyUrl": "https://www.niper.gov.in/sites/default/files/inline-files/upload_224115a06268.pdf",
@@ -4096,42 +4090,6 @@
     "Submit and track the application on the portal"
    ],
    "title": "Senior Manager-2, Regulatory & Business Continuity (USFDA, CMC)"
-  },
-  {
-   "id": "svsu-palwal-skill-instructor-pharmacy-2026",
-   "applyMode": "Online via svsu.ac.in (application link opened 31 Oct 2026)",
-   "applyUrl": "https://svsu.ac.in/wp-content/uploads/2026/10/Advt%20for%20Skill%20Instructor.pdf",
-   "category": "academic",
-   "city": "Palwal",
-   "cvFit": {
-    "reason": "Asks only for B.Pharm + 3 years at Pay Level 6 — you easily qualify, but as an Associate Professor with a Ph.D. and 23 papers this post is far below your level.",
-    "score": 42
-   },
-   "fit": {
-    "level": "Low",
-    "reason": "Pharmacy teaching role in Haryana, but it is an instructor-level post well below your M.Pharm Pharmaceutics + Ph.D. level."
-   },
-   "found": "2026-11-09",
-   "lastDate": "2026-11-23",
-   "notes": "State government skill university; selection by written test + skill test. Separate application and fee for each post. Some private-university degrees are listed as ineligible — check the PDF.",
-   "org": "Shri Vishwakarma Skill University (SVSU)",
-   "posts": [
-    "Skill Instructor – Pharmacy (2 posts, part of 45-post advertisement)"
-   ],
-   "qualification": "B.Pharm with 55% marks plus 3 years' experience, or D.Pharm with 5 years' experience; registration with the State Pharmacy Council. Age 18–42 as on 23 Nov 2026 (relaxation per Haryana rules).",
-   "salary": "Functional Pay Level 6 (7th CPC) as per notification",
-   "sector": "Government",
-   "sourceUrl": "https://www.mysarkarinaukri.com/find/shri-vishwakarma-skill-university-jobs/167701",
-   "state": "Haryana",
-   "steps": [
-    "Download and read the official advertisement (ref. 22/163/2024-5HR-III) from svsu.ac.in",
-    "Register and fill the online application for the Pharmacy Skill Instructor post on svsu.ac.in",
-    "Pay the fee (Rs 1000 for candidates from other states / Haryana general males)",
-    "Submit before midnight on 23 Nov 2026 and keep a printout",
-    "Prepare for the 50-mark written test and 50-mark skill test, then document verification"
-   ],
-   "title": "Skill Instructor (Pharmacy) – 2 posts",
-   "type": "Faculty"
   },
   {
    "id": "swift-group-of-colleges-rajpura-pharmacy-faculty-nov-2026",
