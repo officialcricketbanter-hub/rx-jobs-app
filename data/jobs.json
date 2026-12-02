@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastRun": "2026-12-01T01:14:41Z",
-  "total": 119,
-  "added": 1
+  "lastRun": "2026-12-02T01:24:01Z",
+  "total": 123,
+  "added": 5
  },
  "jobs": [
   {
@@ -129,49 +129,6 @@
    "type": "Scientist"
   },
   {
-   "id": "aiims-bhubaneswar-project-research-scientist-i-pharmacology-depression",
-   "applyMode": "Google Form by 24 Nov 2026, then walk-in interview on 27 Nov 2026 at Dept. of Pharmacology, AIIMS Bhubaneswar",
-   "applyUrl": "https://forms.gle/5AoBfqKonA5ZnksF6",
-   "category": "academic",
-   "city": "Bhubaneswar",
-   "cvFit": {
-    "reason": "Asks for a PG in Pharmaceutical/Life Sciences — your M.Pharm and Ph.D. qualify, but the work is molecular/cell-culture pharmacology and it is a junior contract post for your 6.9 years.",
-    "score": 62
-   },
-   "documents": [
-    "Filled application form",
-    "Original certificates",
-    "Self-attested photocopies",
-    "One passport-size photo"
-   ],
-   "fit": {
-    "level": "Good",
-    "reason": "Pharmaceutical Sciences PG is eligible, but the project is pharmacology/molecular biology rather than pharmaceutics formulation."
-   },
-   "found": "2026-11-23",
-   "lastDate": "2026-11-24",
-   "notes": "ICMR-funded project on depression phenotypes. Google Form deadline is 24 Nov 2026 — very close.",
-   "org": "AIIMS Bhubaneswar",
-   "posted": "2026-11-18",
-   "posts": [
-    "Project Research Scientist-I (Non-Medical)"
-   ],
-   "qualification": "Post-graduate degree (incl. integrated PG) in Life Sciences or Pharmaceutical Sciences; molecular biology and cell-culture experience desirable. Max age 35; candidates in regular government service not eligible.",
-   "salary": "Rs 56,000 + 20% HRA per month (consolidated), 11 months extendable up to 36 months",
-   "sector": "Government",
-   "sourceUrl": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/11/Project-Staff-Recruitment-Advertisement-And-Application-Form-R-MAITI.pdf",
-   "state": "Odisha",
-   "steps": [
-    "Read the advertisement (Advt. PHARMA-13011/4/2026) on the AIIMS Bhubaneswar website",
-    "Fill the Google Form for PRS-I before 24 Nov 2026",
-    "Print and fill the application form attached to the advertisement",
-    "Attend the walk-in interview on 27 Nov 2026 at the Dept. of Pharmacology with originals, photocopies and a passport photo",
-    "Be ready for a possible screening MCQ test"
-   ],
-   "title": "Project Research Scientist-I (Non-Medical), Dept. of Pharmacology – ICMR project",
-   "type": "Scientist"
-  },
-  {
    "id": "aiims-bibinagar-research-associate-iii-dhr-trc-evidence-synthesis",
    "applyMode": "Walk-in interview",
    "applyUrl": "https://aiimsbibinagar.edu.in/pdf/Research/Recruitment%20notice%20with%20application%20proforma.pdf",
@@ -242,6 +199,80 @@
    ],
    "title": "Project Research Scientist-I (Non-Medical) – ICMR TBI project",
    "type": "Scientist"
+  },
+  {
+   "id": "alembic-research-scientist-ipr-formulations-hyderabad",
+   "applyMode": "Online",
+   "applyUrl": "https://freehire.me/jobs/research-scientist-ipr-formulations-alembic-pharmaceuticals-spjsksx3",
+   "category": "other",
+   "city": "Hyderabad",
+   "cvFit": {
+    "reason": "Needs formulation knowledge plus patent/FTO skills — your Pharmaceutics Ph.D. and design patents help, but you have no industry IPR experience.",
+    "score": 62
+   },
+   "fit": {
+    "level": "Good",
+    "reason": "Formulation-patent work suits your Pharmaceutics M.Pharm and Ph.D. and your patent experience."
+   },
+   "found": "2026-12-02",
+   "org": "Alembic Pharmaceuticals",
+   "posted": "2026-11-20",
+   "posts": [
+    "Research Scientist – IPR Formulations"
+   ],
+   "qualification": "Not specified in the posting. Work covers patent landscapes, FTO reports, prior-art searches, design-around strategies for formulation/process patents and patent filings (SciFinder, Orbit, etc.).",
+   "role": "Patent / IPR",
+   "sector": "Private",
+   "sourceUrl": "https://freehire.me/jobs/research-scientist-ipr-formulations-alembic-pharmaceuticals-spjsksx3",
+   "state": "Telangana",
+   "steps": [
+    "Open the listing and follow the apply link to Alembic's careers page",
+    "Highlight your formulation expertise, design patents and literature/patent searching in your CV",
+    "Submit the application online"
+   ],
+   "title": "Research Scientist – IPR Formulations"
+  },
+  {
+   "id": "alvas-college-of-pharmacy-moodbidire-assistant-professor-pharmacy-practice-dec-2026",
+   "applyMode": "Email",
+   "applyUrl": "https://www.facultyplus.com/assistant-professor-job-openings-2026-at-alvas-college-of-pharmacy-moodbidire/",
+   "category": "academic",
+   "city": "Moodbidire",
+   "cvFit": {
+    "reason": "Asks for Pharm.D./M.Pharm in Pharmacy Practice — your specialisation is Pharmaceutics, so you likely don't meet the subject requirement.",
+    "score": 35
+   },
+   "documents": [
+    "Updated bio-data",
+    "Educational certificates and mark sheets",
+    "Experience certificates (if any)",
+    "Identity proof",
+    "Passport-size photograph"
+   ],
+   "fit": {
+    "level": "Low",
+    "reason": "The post is in Pharmacy Practice, while your M.Pharm and Ph.D. are in Pharmaceutics."
+   },
+   "found": "2026-12-02",
+   "notes": "No closing date given ('apply immediately'). Vidyagiri campus, Moodbidire.",
+   "org": "Alva's College of Pharmacy",
+   "posted": "2026-12-01",
+   "posts": [
+    "Assistant Professor (Pharmacy Practice)"
+   ],
+   "qualification": "Pharm.D. or M.Pharm in Pharmacy Practice; freshers and experienced candidates may apply.",
+   "salary": "As per norms",
+   "sector": "Private",
+   "sourceUrl": "https://www.facultyplus.com/assistant-professor-job-openings-2026-at-alvas-college-of-pharmacy-moodbidire/",
+   "state": "Karnataka",
+   "steps": [
+    "Open the listing to get the college's application email address",
+    "Prepare an updated bio-data with copies of certificates, mark sheets, experience certificates, ID proof and a photo",
+    "Email the bio-data and documents to the college",
+    "Call 7204311878 for queries; shortlisted candidates are contacted by email or phone"
+   ],
+   "title": "Assistant Professor, Pharmacy Practice",
+   "type": "Faculty"
   },
   {
    "id": "amity-university-punjab-assistant-professor-pharmacy",
@@ -2176,6 +2207,38 @@
    "type": "Scientist"
   },
   {
+   "id": "ilbs-new-delhi-project-research-scientist-dec-2026",
+   "applyMode": "Online",
+   "category": "academic",
+   "city": "New Delhi",
+   "cvFit": {
+    "reason": "Project scientist posts often accept M.Pharm/Ph.D., and your research record is strong, but the subject and age limit are not verified.",
+    "score": 50
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "A project scientist post at a liver institute; the subject is not confirmed and may not match Pharmaceutics."
+   },
+   "found": "2026-12-02",
+   "lastDate": "2026-12-15",
+   "notes": "2 project posts; eligibility and pay could not be verified this run — check the notification for the required subject (medical vs non-medical).",
+   "org": "Institute of Liver and Biliary Sciences (ILBS)",
+   "posted": "2026-12-01",
+   "posts": [
+    "Project Research Scientist"
+   ],
+   "sector": "Government",
+   "sourceUrl": "https://www.mysarkarinaukri.com/find/institute-liver-and-biliary-sciences-jobs/170093",
+   "state": "Delhi",
+   "steps": [
+    "Open the ILBS notification (ilbs.in) via the source page",
+    "Check the project, subject and age requirements",
+    "Apply online by 15 December 2026"
+   ],
+   "title": "Project Research Scientist (2 posts)",
+   "type": "Scientist"
+  },
+  {
    "id": "indra-ganesan-college-of-pharmacy-trichy-faculty-nov-2026",
    "applyMode": "Online",
    "applyUrl": "https://careers.indraganesan.com/careers/ad/AD-2026-014",
@@ -3095,6 +3158,39 @@
    "type": "Faculty"
   },
   {
+   "id": "novartis-senior-data-science-ai-expert-drug-discovery-hyderabad",
+   "applyMode": "Online (company careers)",
+   "applyUrl": "https://freehire.me/jobs/senior-data-science-and-ai-expert-drug-discovery-hyderabad-novartis-india-agairpuc",
+   "category": "other",
+   "city": "Hyderabad",
+   "cvFit": {
+    "reason": "Wants 4+ years of hands-on ML and generative molecular design — your AI/ML-in-pharma research is relevant but you lack industry ML experience.",
+    "score": 40
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "A heavy ML-engineering role; your Pharmaceutics Ph.D. includes AI/ML in pharma research but not 4 years of production ML."
+   },
+   "found": "2026-12-02",
+   "notes": "Hybrid role with relocation support.",
+   "org": "Novartis India",
+   "posted": "2026-11-25",
+   "posts": [
+    "Senior Data Science and AI Expert – Drug Discovery"
+   ],
+   "qualification": "4+ years in machine learning development, deployment and model lifecycle; proven ML applied to drug discovery, generative models for molecular design, structure-based drug design (docking/scoring), Python and deep learning frameworks, Git.",
+   "role": "AI/ML",
+   "sector": "Private",
+   "sourceUrl": "https://freehire.me/jobs/senior-data-science-and-ai-expert-drug-discovery-hyderabad-novartis-india-agairpuc",
+   "state": "Telangana",
+   "steps": [
+    "Open the listing and follow the link to the Novartis careers page",
+    "Tailor your CV to highlight AI/ML work in pharma, Python and any molecular modelling",
+    "Submit the online application"
+   ],
+   "title": "Senior Data Science and AI Expert – Drug Discovery"
+  },
+  {
    "id": "novo-nordisk-pv-process-excellence-specialist-bangalore",
    "applyMode": "Online on Novo Nordisk careers portal",
    "applyUrl": "https://careers.novonordisk.com/job/Bangalore-PV-Process-Excellence-Specialist-Karn/1437808133/",
@@ -3734,6 +3830,38 @@
     "Submit by 5 Dec 2026; shortlisted candidates are contacted by email"
    ],
    "title": "Professor / Associate Professor / Assistant Professor – Pharmaceutics and other subjects",
+   "type": "Faculty"
+  },
+  {
+   "id": "sardar-patel-college-of-pharmacy-bakrol-professor-associate-assistant-nov-2026",
+   "category": "academic",
+   "city": "Bakrol, Anand",
+   "cvFit": {
+    "reason": "Associate Professor posts usually need M.Pharm + Ph.D. with teaching experience — you have both and are already an Associate Professor; subject and exact rules not verified.",
+    "score": 76
+   },
+   "fit": {
+    "level": "Good",
+    "reason": "Pharmacy faculty posts at all levels; subject not confirmed, but your M.Pharm Pharmaceutics with Ph.D. fits the Associate Professor route."
+   },
+   "found": "2026-12-02",
+   "notes": "November 2026 advertisement; the posting page could not be read this run, so subjects, last date and application mode are not verified. Check the source before applying.",
+   "org": "Sardar Patel College of Pharmacy",
+   "posts": [
+    "Professor",
+    "Associate Professor",
+    "Assistant Professor",
+    "Lecturer"
+   ],
+   "sector": "Private",
+   "sourceUrl": "https://www.pharmatutor.org/content/november-2026/advertisement-for-professor-associate-professor-assistant-professor-lecturer-and-lab-technician-in-sardar-patel-college-of-pharmacy",
+   "state": "Gujarat",
+   "steps": [
+    "Open the PharmaTutor advertisement (November 2026) for subjects, eligibility and the application address",
+    "Prepare a CV with copies of degree, Ph.D. and experience certificates",
+    "Apply by the mode and date given in the advertisement"
+   ],
+   "title": "Professor, Associate Professor, Assistant Professor and Lecturer",
    "type": "Faculty"
   },
   {
