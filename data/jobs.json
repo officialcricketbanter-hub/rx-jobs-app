@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastRun": "2026-12-02T01:24:01Z",
-  "total": 123,
-  "added": 5
+  "lastRun": "2026-12-03T01:24:00Z",
+  "total": 130,
+  "added": 8
  },
  "jobs": [
   {
@@ -127,42 +127,6 @@
    ],
    "title": "Research Scientist-II (Scientist C, Non-Medical) – Multi-Disciplinary Research Unit",
    "type": "Scientist"
-  },
-  {
-   "id": "aiims-bibinagar-research-associate-iii-dhr-trc-evidence-synthesis",
-   "applyMode": "Walk-in interview",
-   "applyUrl": "https://aiimsbibinagar.edu.in/pdf/Research/Recruitment%20notice%20with%20application%20proforma.pdf",
-   "category": "academic",
-   "city": "Bibinagar, Hyderabad",
-   "cvFit": {
-    "reason": "Asks for M.Pharm with 3 years' research and an SCI paper — you have a 3-year DST-SERB JRF and 23 papers, but the work is psychiatry evidence synthesis rather than formulation.",
-    "score": 60
-   },
-   "fit": {
-    "level": "Low",
-    "reason": "Evidence-synthesis (systematic review) work, not Pharmaceutics, though your M.Pharm with research experience is eligible."
-   },
-   "found": "2026-11-12",
-   "lastDate": "2026-11-25",
-   "notes": "One temporary contractual post, funded by the Department of Health Research; work involves systematic reviews, meta-analyses and GRADE assessment.",
-   "org": "AIIMS Bibinagar",
-   "posted": "2026-11-11",
-   "posts": [
-    "Research Associate Grade III"
-   ],
-   "qualification": "MD/MS/MDS or MPH with science; or Ph.D. in Life Sciences, Social Sciences or Public Health; or M.Pharm/M.Sc/M.Tech with at least 3 years of research experience and one SCI-indexed paper. Systematic review/meta-analysis experience desirable.",
-   "salary": "Rs. 67,000 per month + 30% HRA",
-   "sector": "Government",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/aiims-bibinagar-research-associate-walk-in-2026/",
-   "state": "Telangana",
-   "steps": [
-    "Download the notice and application proforma from the AIIMS Bibinagar website",
-    "Check whether any prior email submission deadline applies",
-    "Fill in the proforma and attach self-attested certificates and SCI publications",
-    "Attend the walk-in on 25 Nov 2026 from 9 am at the Department of Psychiatry, AIIMS Bibinagar"
-   ],
-   "title": "Research Associate Grade III (DHR Technical Resource Centre)",
-   "type": "Academic Associate"
   },
   {
    "id": "aiims-new-delhi-jpnatc-project-research-scientist-i-non-medical-dec-2026",
@@ -692,6 +656,44 @@
     "Apply immediately (no fixed last date)"
    ],
    "title": "Principal and Faculty posts",
+   "type": "Faculty"
+  },
+  {
+   "id": "baba-farid-college-of-pharmacy-bathinda-faculty-dec-2026",
+   "applyMode": "Email updated resume to jobs@babafaridgroup.edu.in (position and department in subject line)",
+   "applyUrl": "http://www.babafaridgroup.edu.in",
+   "category": "academic",
+   "city": "Bathinda",
+   "cvFit": {
+    "reason": "Asks for M.Pharm with Ph.D. per PCI for senior posts in Pharmaceutics — you have both, 6.9 years experience, 3.8 years teaching and 23 papers.",
+    "score": 91
+   },
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutics is an advertised subject, matching your M.Pharm Pharmaceutics and Ph.D."
+   },
+   "found": "2026-12-03",
+   "lastDate": "2026-12-12",
+   "notes": "Affiliated to MRSPTU Bathinda — your M.Pharm and Ph.D. university.",
+   "org": "Baba Farid College of Pharmacy (Baba Farid Group of Institutions)",
+   "posted": "2026-11-29",
+   "posts": [
+    "Professor",
+    "Associate Professor",
+    "Assistant Professor",
+    "Lecturer"
+   ],
+   "qualification": "Subjects: Pharmaceutics, Pharmaceutical Chemistry, Pharmacognosy, Pharmacology, Pharmacy Practice. M.Pharm in the relevant subject with Ph.D. for Professor/Associate Professor as per PCI norms; Assistant Professor needs M.Pharm per PCI. College is PCI-approved and affiliated to MRSPTU Bathinda.",
+   "sector": "Private",
+   "sourceUrl": "https://dmc-education.com/2026/11/29/baba-farid-group-of-institutions-recruitment-2026-principal-professor-associate-professor-assistant-professor-lecturer-coach-vacancies-apply-by-12-december/",
+   "state": "Punjab",
+   "steps": [
+    "Pick the post (Associate Professor – Pharmaceutics fits best) and confirm details on babafaridgroup.edu.in",
+    "Prepare CV highlighting Ph.D., 6.9 years experience, 23 papers and patents",
+    "Email CV with scanned certificates to jobs@babafaridgroup.edu.in with post + department in the subject",
+    "Apply before 12 Dec 2026 and keep originals ready for interview"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor / Lecturer – Baba Farid College of Pharmacy",
    "type": "Faculty"
   },
   {
@@ -1391,6 +1393,40 @@
    "type": "Scientist"
   },
   {
+   "id": "csir-iiim-jammu-project-scientist-iii-advt-45-2026",
+   "applyMode": "Walk-in interview on 17 Dec 2026 at CSIR-IIIM, Canal Road, Jammu",
+   "applyUrl": "https://iiim.res.in/wp-content/uploads/2026/12/advt-45-2026.pdf",
+   "category": "academic",
+   "city": "Jammu",
+   "cvFit": {
+    "reason": "Needs a Pharmacology/Biotech Ph.D. and 7 years of R&D — your Ph.D. is Pharmaceutical Sciences and most of your experience is teaching.",
+    "score": 38
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "Asks for a Ph.D. in Pharmacology or Biotechnology, not Pharmaceutics."
+   },
+   "found": "2026-12-03",
+   "lastDate": "2026-12-17",
+   "org": "CSIR-Indian Institute of Integrative Medicine",
+   "posted": "2026-12-01",
+   "posts": [
+    "Project Scientist-III"
+   ],
+   "qualification": "Doctoral degree in Pharmacology or Biotechnology with at least 7 years of R&D experience.",
+   "sector": "Government",
+   "sourceUrl": "https://www.freejobalert.com/articles/csir-iiim-recruitment-2026-project-associate-project-assistant-3086494",
+   "state": "Jammu & Kashmir",
+   "steps": [
+    "Read Advt 45/2026 on iiim.res.in",
+    "Check that your Ph.D. subject and R&D years meet the post",
+    "Fill the application format in the notice",
+    "Attend walk-in on 17 Dec 2026 with originals and copies"
+   ],
+   "title": "Project Scientist-III – CSIR-IIIM (Advt 45/2026)",
+   "type": "Scientist"
+  },
+  {
    "id": "cusb-gaya-professor-associate-assistant-professor-pharmacy-advt-49",
    "applyMode": "Online only (Samarth portal); no offline forms",
    "applyUrl": "https://curec.samarth.ac.in",
@@ -1466,6 +1502,40 @@
     "Fill the form and send it with CV and documents as instructed"
    ],
    "title": "Teaching positions, Faculty of Pharmaceutical Sciences",
+   "type": "Faculty"
+  },
+  {
+   "id": "dev-bhoomi-uttarakhand-university-pharmaceutical-sciences-faculty-dec-2026",
+   "applyMode": "Email updated CV and research details to hr@dbuu.ac.in",
+   "category": "academic",
+   "city": "Dehradun",
+   "cvFit": {
+    "reason": "Asks for a Ph.D. with Scopus papers — you have a Ph.D., 23 Scopus/UGC papers and 6.9 years experience, fitting Associate Professor.",
+    "score": 82
+   },
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutical technology and drug development match your Pharmaceutics M.Pharm and Ph.D."
+   },
+   "found": "2026-12-03",
+   "notes": "No last date stated in the advertisement.",
+   "org": "Dev Bhoomi Uttarakhand University",
+   "posted": "2026-11-29",
+   "posts": [
+    "Professor",
+    "Associate Professor",
+    "Assistant Professor"
+   ],
+   "qualification": "Ph.D. in the relevant field with UGC/statutory-body eligibility; Scopus/Web of Science publications expected. Areas: Pharmacy, Pharmaceutical Research, Drug Development, Pharmaceutical Technology.",
+   "sector": "Private",
+   "sourceUrl": "https://dmc-education.com/2026/11/29/dev-bhoomi-uttarakhand-university-recruitment-2026-professor-associate-professor-assistant-professor-vacancies-in-multiple-disciplines-apply-via-email/",
+   "state": "Uttarakhand",
+   "steps": [
+    "Prepare CV with Scopus/WoS publication list and research details",
+    "Email to hr@dbuu.ac.in mentioning Associate Professor – Pharmaceutical Sciences",
+    "Contact HR to confirm the last date"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmaceutical Sciences",
    "type": "Faculty"
   },
   {
@@ -1645,6 +1715,39 @@
    "type": "Faculty"
   },
   {
+   "id": "ganpat-university-pharmacy-assistant-professor-pharmaceutics-qa",
+   "applyMode": "Online Google Form linked on the university career page",
+   "applyUrl": "https://www.ganpatuniversity.ac.in/career/requirement-at-faculty-of-pharmacy-and-nursing-physiotherapy-health-care",
+   "category": "academic",
+   "city": "Mehsana",
+   "cvFit": {
+    "reason": "Pharmaceutics & QA matches your M.Pharm, Ph.D. and QbD research, but it is an Assistant Professor post — below your current Associate Professor level.",
+    "score": 78
+   },
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutics & QA is an advertised subject, matching your specialisation and QbD work."
+   },
+   "found": "2026-12-03",
+   "notes": "Rolling opening; no last date shown.",
+   "org": "Ganpat University",
+   "posts": [
+    "Assistant Professor"
+   ],
+   "qualification": "Subjects: Pharmaceutics and Quality Assurance, Pharmacology, Pharmaceutical Chemistry, Pharmacognosy. Eligibility per the university's teaching-positions criteria (PCI/UGC norms).",
+   "sector": "Private",
+   "sourceUrl": "https://www.ganpatuniversity.ac.in/career/requirement-at-faculty-of-pharmacy-and-nursing-physiotherapy-health-care",
+   "state": "Gujarat",
+   "steps": [
+    "Open the Ganpat University career page (Faculty of Pharmacy row)",
+    "Read the linked qualification & eligibility criteria",
+    "Fill the Google Form via 'Click here' and upload your CV",
+    "Mention Pharmaceutics & QA as preferred subject"
+   ],
+   "title": "Assistant Professor – Faculty of Pharmacy (Pharmaceutics & QA, Pharmacology, Pharma Chemistry, Pharmacognosy)",
+   "type": "Faculty"
+  },
+  {
    "id": "gehu-bhimtal-college-of-pharmacy-assistant-professor-lecturer-nov-2026",
    "category": "academic",
    "city": "Bhimtal",
@@ -1718,6 +1821,47 @@
     "Attend the walk-in at Main Campus, Haridwar on 4 Dec 2026, 11:00 AM with originals and fee receipt"
    ],
    "title": "Assistant Professor (Contract) – Pharmaceutical Sciences, Walk-in",
+   "type": "Faculty"
+  },
+  {
+   "id": "gokul-group-of-institutions-vizianagaram-pharmacy-faculty-dec-2026",
+   "applyMode": "Email CV within 7 days of notification or submit in person at campus, Piridi, Bobbili – 535550",
+   "category": "academic",
+   "city": "Bobbili, Vizianagaram",
+   "cvFit": {
+    "reason": "Your M.Pharm, Ph.D. and 3.8 years teaching suit an Associate Professor post, but the subject is not specified and Coastal AP candidates are preferred.",
+    "score": 70
+   },
+   "documents": [
+    "CV / bio-data",
+    "Educational certificates and mark sheets",
+    "Experience certificates",
+    "Recent passport-size photo"
+   ],
+   "fit": {
+    "level": "Good",
+    "reason": "General pharmacy faculty posts; your M.Pharm Pharmaceutics + Ph.D. qualify for senior posts."
+   },
+   "found": "2026-12-03",
+   "lastDate": "2026-12-08",
+   "org": "Gokul Group of Institutions",
+   "posted": "2026-12-01",
+   "posts": [
+    "Professor",
+    "Associate Professor",
+    "Assistant Professor"
+   ],
+   "qualification": "PG in the relevant discipline; Assistant Professor (Pharmacy) needs M.Pharm. NET/SET/Ph.D. or experience preferred; freshers and experienced may apply. Preference to Coastal AP candidates.",
+   "sector": "Private",
+   "sourceUrl": "https://www.facultyplus.com/faculty-hiring-2026-at-gokul-group-of-institutions-vizianagaram/",
+   "state": "Andhra Pradesh",
+   "steps": [
+    "Get the email address from the facultyplus notice / newspaper ad",
+    "Email CV with certificates (or submit at the Piridi, Bobbili campus)",
+    "Apply by about 8 Dec 2026 (7 days from 1 Dec notice)",
+    "Wait for shortlisting email"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmacy",
    "type": "Faculty"
   },
   {
@@ -2128,6 +2272,41 @@
    ],
    "title": "Assistant Professor, Pharmaceutical Engineering & Technology",
    "type": "Faculty"
+  },
+  {
+   "id": "iit-bhu-project-research-scientist-i-icmr-pvdf-drug-delivery-dec-2026",
+   "applyMode": "Email to PI and Co-PI (addresses in official notice), subject 'Application for Project Research Scientist-I (Non-Medical) in ICMR funded project'",
+   "applyUrl": "https://iitbhu.ac.in/contents/institute/2026/project/project_ps1_phe_icmr_pvdf.pdf",
+   "category": "academic",
+   "city": "Varanasi",
+   "cvFit": {
+    "reason": "M.Pharm with drug-delivery work fits, and your Ph.D. is a bonus — but it is a project-level post below your experience and has a 35-year age cap.",
+    "score": 66
+   },
+   "fit": {
+    "level": "Good",
+    "reason": "M.Pharm Pharmaceutical Sciences is eligible and drug-delivery experience is desirable, matching your NDDS research."
+   },
+   "found": "2026-12-03",
+   "lastDate": "2026-12-18",
+   "org": "IIT (BHU) Varanasi",
+   "posted": "2026-11-27",
+   "posts": [
+    "Project Research Scientist-I (Non-Medical)"
+   ],
+   "qualification": "Master's (M.Tech/M.Pharm) in Ceramic Engineering, Pharmaceutical Sciences, Materials Science, Life Sciences or related field. Desirable: biomaterials, polymers, nanomaterials, nerve regeneration, drug delivery. Max age 35 (relaxation per rules).",
+   "salary": "Rs 56,000 + 20% HRA = Rs 67,200 per month",
+   "sector": "Government",
+   "sourceUrl": "https://www.freejobalert.com/articles/iit-bhu-project-research-scientist-1-non-medical-recruitment-2026-3085523",
+   "state": "Uttar Pradesh",
+   "steps": [
+    "Download the official PDF (Advt EMDR/SG/16/2026-01-02892) and note PI/Co-PI emails",
+    "Check the age limit (35) against your age",
+    "Email CV, certificates and cover letter stressing drug-delivery and polymer work",
+    "Send before 18 Dec 2026"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical) – ICMR project",
+   "type": "Scientist"
   },
   {
    "id": "iit-bhu-project-research-scientist-i-pharmacology-icmr",
@@ -4085,6 +4264,39 @@
    "type": "Faculty"
   },
   {
+   "id": "ss-rana-co-patent-professional-pharma-dec-2026",
+   "applyMode": "Online via S.S. Rana careers page",
+   "applyUrl": "https://ssrana.in/careers/apply-now/",
+   "category": "other",
+   "city": "Delhi (also Chennai, Mumbai, Kolkata, Pune, Bangalore)",
+   "cvFit": {
+    "reason": "M.Pharm is eligible and you have 2 design patents, but they want 2–5 years of hands-on patent drafting/prosecution experience.",
+    "score": 55
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "IPR role; pharma background helps but it does not use your teaching/formulation specialisation directly."
+   },
+   "found": "2026-12-03",
+   "org": "S.S. Rana & Co.",
+   "posted": "2026-12-02",
+   "posts": [
+    "Patent Professional"
+   ],
+   "qualification": "B.E/B.Tech/M.E/M.Tech/M.Sc/M.Pharm with 2–5 years of patent experience. Onsite or remote.",
+   "role": "Patent / IPR",
+   "sector": "Private",
+   "sourceUrl": "https://www.biotecnika.org/2026/12/ss-rana-patent-professional-job/",
+   "state": "Delhi",
+   "steps": [
+    "Open ssrana.in/careers/apply-now",
+    "Choose the Pharma/Biotech patent profile",
+    "Upload CV stressing your 2 design patents and pharma R&D writing",
+    "Submit and follow up by email"
+   ],
+   "title": "Patent Professional (Biotech / Pharma)"
+  },
+  {
    "id": "sun-pharma-medical-writer-mumbai-nov-2026",
    "applyMode": "Online via Sun Pharma careers",
    "applyUrl": "https://sunpharma.com/careers/",
@@ -4261,6 +4473,41 @@
    ],
    "title": "Professor / Associate Professor / Assistant Professor – Pharmacy",
    "type": "Faculty"
+  },
+  {
+   "id": "tata-memorial-centre-project-research-scientist-i-paediatric-cml-dec-2026",
+   "applyMode": "Online only (Ref. TMC/AD/194/2026)",
+   "applyUrl": "https://tmc.gov.in/postmaster/Details.aspx?adv=5Hk2CSIIbK1KH007WCmOwA==",
+   "category": "academic",
+   "city": "Mumbai",
+   "cvFit": {
+    "reason": "Pharmacy PG is eligible and your Ph.D. is desirable, but it needs 2 years of clinical research experience, which your CV does not show.",
+    "score": 48
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "Clinical-trial project in oncology; pharmacy degree is eligible but it does not use your Pharmaceutics specialisation."
+   },
+   "found": "2026-12-03",
+   "lastDate": "2026-12-14",
+   "org": "Tata Memorial Centre",
+   "posted": "2026-12-02",
+   "posts": [
+    "Project Research Scientist-I (Non-Medical)"
+   ],
+   "qualification": "M.Sc./integrated PG in Life Sciences, Clinical Research, Biochemistry, Microbiology, Pharmacology & Toxicology, Pharmacy, Zoology or Botany, with 2 years post-qualification clinical research experience. Ph.D. desirable. Max age 45.",
+   "salary": "Rs 72,800 per month (incl. 30% HRA)",
+   "sector": "Government",
+   "sourceUrl": "https://www.biotecnika.org/2026/12/tata-memorial-centre-project-research-scientist-job-2026/",
+   "state": "Maharashtra",
+   "steps": [
+    "Read the official notice (Ref. TMC/AD/194/2026)",
+    "Register at tmc.gov.in/Temp/frm_Registration.aspx",
+    "Fill the online form and upload documents",
+    "Submit before 14 Dec 2026, 5:30 pm"
+   ],
+   "title": "Project Research Scientist-I (Non-Medical) – ICMR paediatric CML trial",
+   "type": "Scientist"
   },
   {
    "id": "tetri-chandravansi-pharmacy-college-palamu-faculty",
