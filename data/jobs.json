@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastRun": "2026-12-03T01:24:00Z",
-  "total": 130,
-  "added": 8
+  "lastRun": "2026-12-04T02:10:00Z",
+  "total": 133,
+  "added": 6
  },
  "jobs": [
   {
@@ -239,6 +239,46 @@
    "type": "Faculty"
   },
   {
+   "id": "amity-university-noida-pharmacy-faculty-2027-28",
+   "applyMode": "Online careers portal or email careers@amity.edu",
+   "applyUrl": "https://www.amity.edu/career_amity.aspx",
+   "category": "academic",
+   "city": "Noida",
+   "cvFit": {
+    "reason": "Asks for Pharmaceutics faculty under UGC norms — you have the Pharmaceutics Ph.D., 6.9 years, Associate Professor rank and 23 papers.",
+    "score": 90
+   },
+   "documents": [
+    "Updated CV"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutics is one of the listed specialisations, matching your M.Pharm and Ph.D."
+   },
+   "found": "2026-12-04",
+   "lastDate": "2026-12-31",
+   "org": "Amity University, Noida",
+   "posted": "2026-12-02",
+   "posts": [
+    "Professor (Pharmacy)",
+    "Associate Professor (Pharmacy)",
+    "Assistant Professor (Pharmacy)"
+   ],
+   "qualification": "Specialisations: Pharmaceutics, Pharmacology, Pharmacy Practice, Pharmaceutical Chemistry; qualifications and experience as per current UGC Regulations.",
+   "salary": "Competitive (not specified)",
+   "sector": "Private",
+   "sourceUrl": "https://facultyvacancy.com/job/amity-university-noida-delhi-ncr-campus-faculty-recruitment-for-ay-2027-28/",
+   "state": "Uttar Pradesh",
+   "steps": [
+    "Open amity.edu/career_amity.aspx and apply for Pharmacy – Pharmaceutics",
+    "Or email your CV to careers@amity.edu with subject 'Associate Professor – Pharmacy (Pharmaceutics)'",
+    "Attach publication list, patents and Ph.D. details",
+    "Apply before 31 Dec 2026"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmacy (AY 2027-28)",
+   "type": "Faculty"
+  },
+  {
    "id": "amity-university-punjab-assistant-professor-pharmacy",
    "applyMode": "Online (job-portal listing via Shine.com)",
    "category": "academic",
@@ -269,6 +309,41 @@
     "Mention Pharmacy Council registration number"
    ],
    "title": "Assistant Professor of Pharmacy",
+   "type": "Faculty"
+  },
+  {
+   "id": "amity-university-punjab-professor-pharmaceutics",
+   "applyMode": "Email updated CV (address on the listing's Apply button)",
+   "category": "academic",
+   "city": "Mohali",
+   "cvFit": {
+    "reason": "Subject matches your Pharmaceutics M.Pharm and Ph.D. perfectly, but a Professor post normally expects about 10 years and Ph.D. guidance — you have 6.9 years, so it is a stretch.",
+    "score": 58
+   },
+   "documents": [
+    "Updated CV"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Post is in Pharmaceutics, exactly your M.Pharm specialisation, and needs a Pharmaceutics Ph.D."
+   },
+   "found": "2026-12-04",
+   "org": "Amity University Punjab",
+   "posted": "2026-12-01",
+   "posts": [
+    "Professor (Pharmaceutics)"
+   ],
+   "qualification": "B.Pharm and M.Pharm in Pharmaceutics or relevant specialisation with a mandatory Ph.D. in Pharmaceutics or closely related discipline; significant teaching and research experience, quality peer-reviewed publications, research guidance, academic administration and curriculum development experience.",
+   "sector": "Private",
+   "sourceUrl": "https://freehire.me/jobs/professor-pharmaceutics-amity-university-punjab-uzntw5wb",
+   "state": "Punjab",
+   "steps": [
+    "Open the source listing and click Apply to reveal the HR email",
+    "Prepare an updated CV highlighting Pharmaceutics publications, patents and Ph.D. guidance",
+    "Email the CV with subject 'Application for Professor – Pharmaceutics'",
+    "Mention current designation (Associate Professor), total experience and notice period"
+   ],
+   "title": "Professor – Pharmaceutics",
    "type": "Faculty"
   },
   {
@@ -2131,44 +2206,6 @@
    "type": "Scientist"
   },
   {
-   "id": "icmr-nie-scientist-b-d-non-medical",
-   "applyMode": "Online form",
-   "applyUrl": "https://recruitment.icmr.org.in",
-   "category": "academic",
-   "city": "Chennai",
-   "cvFit": {
-    "reason": "Non-medical posts name biomedical subjects or Pharm.D, not M.Pharm, and focus on epidemiology/disease modelling.",
-    "score": 30
-   },
-   "fit": {
-    "level": "Low",
-    "reason": "Non-medical posts target biomedical science/Pharm.D and disease modelling — not a Pharmaceutics role, and M.Pharm eligibility is unclear."
-   },
-   "found": "2026-10-20",
-   "lastDate": "2026-11-26",
-   "notes": "All-India transfer liability. Only 8 posts in total, mostly medical.",
-   "org": "ICMR-National Institute of Epidemiology (NIE)",
-   "posted": "2026-10-08",
-   "posts": [
-    "Scientist-D (Non-Medical)",
-    "Scientist-B (Non-Medical, Disease Modeling)"
-   ],
-   "qualification": "Non-medical posts need a Master's in a biomedical-science subject or a UGC/PCI-recognised Pharm.D; M.Pharm is not named explicitly. Other posts are for MBBS/veterinary graduates.",
-   "salary": "Scientist-B Level 10 (Rs 56,100–1,77,500); Scientist-D Level 12 (Rs 78,800–2,09,200)",
-   "sector": "Government",
-   "sourceUrl": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1791381044_icmr-ninadvertisementscientist-bcd.pdf",
-   "state": "Tamil Nadu",
-   "steps": [
-    "Read the official notification to confirm whether M.Pharm counts as a biomedical-science Master's",
-    "Register on recruitment.icmr.org.in and log in with the emailed credentials",
-    "Fill the form, upload documents, photo and signature",
-    "Pay the fee (Rs 1,500 general; exempt for SC/ST/women/PwD/EWS) and submit by 26 Nov 2026, 5:30 pm",
-    "Print the submitted application"
-   ],
-   "title": "Scientist B / C / D (Medical & Non-Medical) – Adv. ICMR/NIE/01/2026",
-   "type": "Scientist"
-  },
-  {
    "id": "icmr-nirbi-kolkata-scientist-d-non-medical-2026",
    "applyMode": "Online",
    "applyUrl": "https://recruitment.icmr.org.in",
@@ -2926,6 +2963,43 @@
    "title": "Associate Clinical Trial Manager"
   },
   {
+   "id": "mhrb-assam-lecturer-institute-of-pharmacy-gmc-2026",
+   "applyMode": "Online via NHM Assam website",
+   "applyUrl": "https://nhm.assam.gov.in/",
+   "category": "academic",
+   "city": "Guwahati",
+   "cvFit": {
+    "reason": "Government pharmacy teaching post at entry level; you are over-qualified, and it needs first class in both B.Pharm and M.Pharm plus Assam Pharmacy Council registration — your B.Pharm CGPA 7.15 and Bihar registration may not qualify.",
+    "score": 55
+   },
+   "fit": {
+    "level": "Good",
+    "reason": "Pharmacy lecturer post open to any M.Pharm specialisation including your Pharmaceutics M.Pharm."
+   },
+   "found": "2026-12-04",
+   "lastDate": "2026-12-16",
+   "notes": "Advt. No. MHRB/74/Lecturer/2026/5164. Vacancies: UR 8, OBC/MOBC 4, ST(P) 1; 3 reserved for women. Your B.Pharm CGPA 7.15 may not count as first class — check the conversion rule; Assam Pharmacy Council registration is needed.",
+   "org": "Medical and Health Recruitment Board, Assam",
+   "posted": "2026-11-26",
+   "posts": [
+    "Lecturer, Institute of Pharmacy attached to Government Medical Colleges (13 posts)"
+   ],
+   "qualification": "First class B.Pharm and M.Pharm, or first class Pharm.D, from a PCI-recognised institution (or first class B.Pharm with 3 years teaching/research experience); registration with Assam Pharmacy Council required.",
+   "salary": "Rs. 57,700 – 1,82,400 per month (Academic Level-10) plus allowances",
+   "sector": "Government",
+   "sourceUrl": "https://www.facultyplus.com/lecturer-recruitment-2026-at-medical-and-health-recruitment-board-assam/",
+   "state": "Assam",
+   "steps": [
+    "Read advertisement MHRB/74/Lecturer/2026/5164 (dated 26 Nov 2026) on nhm.assam.gov.in",
+    "Check the first-class B.Pharm/M.Pharm rule and Assam Pharmacy Council registration requirement",
+    "Register and fill the online form on the NHM Assam portal",
+    "Upload photograph and signature (certificates are not uploaded at this stage)",
+    "Submit before 16 Dec 2026 and keep the printout"
+   ],
+   "title": "Lecturer – Institute of Pharmacy (Govt Medical Colleges)",
+   "type": "Faculty"
+  },
+  {
    "id": "moonray-institute-pharmaceutical-sciences-shadnagar-faculty-nov-2026",
    "applyMode": "Email, post or in person",
    "category": "academic",
@@ -3252,47 +3326,6 @@
    ],
    "title": "Assistant Professor (contractual) – M.Tech Medical Devices programme",
    "type": "Faculty"
-  },
-  {
-   "id": "niper-raebareli-project-research-scientist-i-icmr-parkinsons-microparticle",
-   "applyMode": "Walk-in interview (26 Nov 2026, 10:00 am; no entry after 11:00 am)",
-   "applyUrl": "https://niperraebareli.edu.in/Jobs/2026/Project_Position_Advertisement_ICMR_Pharmacology_and_Toxicology-Final.pdf",
-   "category": "academic",
-   "city": "Lucknow (transit campus)",
-   "cvFit": {
-    "reason": "Asks for M.Pharm Pharmacology or life-science M.Sc and age ≤35 — your Pharmaceutics M.Pharm and Ph.D. fit the microparticle formulation work, but the subject and age criteria may not match.",
-    "score": 50
-   },
-   "documents": [
-    "Prescribed application form",
-    "CV",
-    "Photocopies of all certificates"
-   ],
-   "fit": {
-    "level": "Low",
-    "reason": "Project lists M.Pharm Pharmacology, not Pharmaceutics, though the sustained-release microparticle work overlaps with your drug-delivery background."
-   },
-   "found": "2026-11-19",
-   "lastDate": "2026-11-26",
-   "notes": "Age limit 35 may exclude you unless relaxation applies; check eligibility for M.Pharm Pharmaceutics with the PI.",
-   "org": "NIPER Raebareli",
-   "posted": "2026-11-18",
-   "posts": [
-    "Project Research Scientist-I (Non-Medical)"
-   ],
-   "qualification": "M.Sc Life Science/Biochemistry/Neuroscience/Biotechnology with 60%, or MS Pharm / M.Pharm (Pharmacology), M.Tech Biotech, MD Pharmacology or MVSc; second-class PG with Ph.D. also qualifies. Max age 35 (relaxable). ICMR project on an oral sustained-release microparticle platform for Parkinson's therapy.",
-   "salary": "Rs 56,000 + HRA",
-   "sector": "Government",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/niper-raebareli-jobs-project-research-scientist-2026/",
-   "state": "Uttar Pradesh",
-   "steps": [
-    "Download the official advertisement and application form from the NIPER Raebareli PDF",
-    "Email the filled form and CV to the PI (Dr. Ashok K. Datusalia) in advance",
-    "Attend the walk-in at NIPER Raebareli transit campus, Lucknow on 26 Nov 2026 by 10:00 am",
-    "Carry the form, CV and photocopies of all certificates; ask the PI about online interview if needed"
-   ],
-   "title": "Project Research Scientist-I (Non-Medical) – ICMR project",
-   "type": "Scientist"
   },
   {
    "id": "nmims-sptm-hyderabad-pharmaceutics-faculty",
@@ -4044,6 +4077,42 @@
    "type": "Faculty"
   },
   {
+   "id": "sctimst-scientist-c-dhr-project-p5355-dec-2026",
+   "applyMode": "Online",
+   "applyUrl": "https://rect.sctimst.ac.in/activeNotification",
+   "category": "academic",
+   "city": "Thiruvananthapuram",
+   "cvFit": {
+    "reason": "M.Pharm qualifies, but it wants 4 years in epidemiology/health-economics and is reserved for EWS — your experience is in formulation and teaching.",
+    "score": 45
+   },
+   "fit": {
+    "level": "Low",
+    "reason": "M.Pharm is eligible, but the work is epidemiology and health economics, not Pharmaceutics."
+   },
+   "found": "2026-12-04",
+   "lastDate": "2026-12-16",
+   "notes": "Post is reserved for EWS; UR candidates are considered only if no eligible EWS candidate applies.",
+   "org": "Sree Chitra Tirunal Institute for Medical Sciences & Technology (SCTIMST)",
+   "posted": "2026-12-01",
+   "posts": [
+    "Scientist C (Medical/Non-Medical) – 1 (EWS)"
+   ],
+   "qualification": "M.Pharm or Pharm.D (or MBBS/MD/MPH/M.Sc Life Science/MHA) with 4 years experience in epidemiology, evidence synthesis, health economics and cost-effectiveness analysis; temporary contract post under DHR project P-5355.",
+   "salary": "Rs. 67,000 per month + 18% HRA",
+   "sector": "Government",
+   "sourceUrl": "https://www.freejobalert.com/articles/sctimst-scientist-c-recruitment-2026-3087198",
+   "state": "Kerala",
+   "steps": [
+    "Read notification H_2026-27_2865 on sctimst.ac.in/Recruitment",
+    "Check the EWS reservation (UR considered only if no EWS candidate)",
+    "Apply online at rect.sctimst.ac.in before 16 Dec 2026",
+    "Highlight any evidence-synthesis, systematic review or ML/data work"
+   ],
+   "title": "Scientist C (Medical/Non-Medical) – DHR project",
+   "type": "Scientist"
+  },
+  {
    "id": "sharda-university-agra-professor-pharmacy-nov-2026",
    "applyMode": "Online (HRMates form / QR code on poster)",
    "applyUrl": "https://app.hrmates.com/Index.aspx?Form=JobOpenings&Company=t%2fsDnstRGs8%3d&Source=5&uIds=15491&Vacancy=1783&Unit=16358&Location=88487",
@@ -4261,6 +4330,46 @@
     "Be ready to join immediately with relieving letter and original certificates"
    ],
    "title": "Professor / Associate Professor / Assistant Professor (Pharmaceutics, Pharm. Chemistry, Regulatory Affairs)",
+   "type": "Faculty"
+  },
+  {
+   "id": "srms-bareilly-unnao-pharmacy-faculty-dec-2026",
+   "applyMode": "Online portal or email",
+   "applyUrl": "https://myportal.srms.ac.in/career",
+   "category": "academic",
+   "city": "Bareilly / Unnao",
+   "cvFit": {
+    "reason": "Associate Professor in Pharmaceutics under PCI norms — you have the Ph.D., 6.9 years and already hold that rank; only one Associate post is open.",
+    "score": 88
+   },
+   "documents": [
+    "Updated CV"
+   ],
+   "fit": {
+    "level": "Strong",
+    "reason": "Pharmaceutics is a listed specialisation, matching your M.Pharm and Ph.D."
+   },
+   "found": "2026-12-04",
+   "lastDate": "2026-12-12",
+   "org": "Shri Ram Murti Smarak (SRMS) Trust Institutions",
+   "posted": "2026-12-02",
+   "posts": [
+    "Professor (Pharmacy) – 2",
+    "Associate Professor (Pharmacy) – 1",
+    "Assistant Professor (Pharmacy) – 1"
+   ],
+   "qualification": "Specialisations: Pharmaceutics, Pharmacy Practice, Pharmaceutical Chemistry, Pharmacology; qualification and experience as per UGC/PCI norms.",
+   "salary": "Not specified (as per experience and norms)",
+   "sector": "Private",
+   "sourceUrl": "https://facultyvacancy.com/job/shri-ram-murti-smarak-trust-institutions-faculty-recruitment-2026-in-bareilly-and-unnao-campuses/",
+   "state": "Uttar Pradesh",
+   "steps": [
+    "Apply on myportal.srms.ac.in/career for Associate Professor – Pharmacy (Pharmaceutics)",
+    "Or email your CV to career@srmscet.edu.in",
+    "Mention preferred campus (Bareilly or Unnao)",
+    "Submit by 12 Dec 2026"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmacy",
    "type": "Faculty"
   },
   {
@@ -4695,6 +4804,48 @@
    "type": "Faculty"
   },
   {
+   "id": "vistas-chennai-pharmacy-faculty-dec-2026",
+   "applyMode": "Online through careers page / email",
+   "applyUrl": "https://vistas.ac.in/careers/",
+   "category": "academic",
+   "city": "Chennai",
+   "cvFit": {
+    "reason": "Associate Professor in pharmacy fits your Ph.D., 6.9 years and 23 papers; subject not specified and the job is far from your priority states.",
+    "score": 80
+   },
+   "documents": [
+    "Updated CV",
+    "Copies of certificates",
+    "Passport-size photograph"
+   ],
+   "fit": {
+    "level": "Good",
+    "reason": "General pharmacy faculty call where a Pharmaceutics M.Pharm with Ph.D. fits the Associate Professor cadre."
+   },
+   "found": "2026-12-04",
+   "lastDate": "2026-12-12",
+   "org": "Vels Institute of Science, Technology & Advanced Studies (VISTAS)",
+   "posted": "2026-12-04",
+   "posts": [
+    "Professor (Pharmacy)",
+    "Associate Professor (Pharmacy)",
+    "Assistant Professor (Pharmacy)"
+   ],
+   "qualification": "As per UGC/PCI norms for each cadre; no subject-wise details given in the advertisement.",
+   "salary": "As per norms",
+   "sector": "Private",
+   "sourceUrl": "https://facultytick.com/2026/12/04/vels-institute-of-science-technology-advanced-studies-vistas-applications-are-invited-for-the-post-of-professor-associate-professor-and-assistant-professor-teaching-and-non-teaching-job-opportun/",
+   "state": "Tamil Nadu",
+   "steps": [
+    "Open vistas.ac.in/careers and choose the Pharmacy discipline",
+    "Apply for Associate Professor (Pharmaceutics)",
+    "Attach updated CV, certificate copies and passport photo",
+    "Submit on or before 12 Dec 2026"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmacy",
+   "type": "Faculty"
+  },
+  {
    "id": "vivekananda-global-college-of-pharmacy-sivagangai-faculty",
    "applyMode": "Email or post",
    "applyUrl": "https://www.vgcop.in",
@@ -4817,41 +4968,6 @@
     "Submit application"
    ],
    "title": "Toxicologist with Regulatory Module Writing Experience (Assistant Manager)"
-  },
-  {
-   "id": "zydus-formulation-scientist-deputy-manager-vaccine-rd-ahmedabad",
-   "applyMode": "LinkedIn Easy Apply",
-   "applyUrl": "https://www.linkedin.com/jobs/view/4486145260/",
-   "category": "other",
-   "city": "Ahmedabad",
-   "cvFit": {
-    "reason": "Asks for 8–15 years with biotech formulation; you have strong formulation/QbD research but 6.9 years, mostly academic, and no vaccine work.",
-    "score": 56
-   },
-   "fit": {
-    "level": "Good",
-    "reason": "Formulation development matches your M.Pharm Pharmaceutics and Ph.D., though this role is for vaccines/biologics."
-   },
-   "found": "2026-11-03",
-   "notes": "Seen via a BioTecNika repost of the LinkedIn listing; full-time, on-site.",
-   "org": "Zydus Lifesciences (Zydus Biotechnology)",
-   "posted": "2026-11-02",
-   "posts": [
-    "Formulation Scientist – Deputy Manager / Associate Manager (Vaccine R&D)"
-   ],
-   "qualification": "Ph.D./M.Sc. in Biotechnology, Biochemistry or Microbiology, or a master's in pharmacy or engineering with biotechnology; 8–15 years of experience, including at least 1 year each in formulation and biotechnology research.",
-   "role": "Formulation R&D",
-   "sector": "Private",
-   "source": "LinkedIn",
-   "sourceUrl": "https://www.linkedin.com/jobs/view/4486145260/",
-   "state": "Gujarat",
-   "steps": [
-    "Open the LinkedIn job post and check that it is still accepting applications",
-    "Update your LinkedIn profile to highlight formulation development, QbD and Design Expert work",
-    "Apply with Easy Apply, attaching a CV that stresses formulation R&D and your research years",
-    "Mention your M.Pharm Pharmaceutics, Ph.D. and patents in the cover note"
-   ],
-   "title": "Formulation Scientist – Deputy Manager (Vaccine R&D)"
   }
  ]
 }
