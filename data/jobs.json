@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastRun": "2026-12-04T02:10:00Z",
+  "lastRun": "2026-12-05T01:22:00Z",
   "total": 133,
-  "added": 6
+  "added": 1
  },
  "jobs": [
   {
@@ -3251,43 +3251,6 @@
    "type": "Scientist"
   },
   {
-   "id": "niper-mohali-research-associate-iii-pharmacy-practice-advt-31-2026",
-   "applyMode": "Offline hard copy by post/courier/hand + scanned PDF by email",
-   "applyUrl": "https://www.niper.gov.in/sites/default/files/inline-files/upload_224115a06268.pdf",
-   "category": "academic",
-   "city": "Mohali",
-   "cvFit": {
-    "reason": "Asks for M.Pharm with 3 years' experience or a Ph.D. — you have both plus 6.9 years and 23 papers, but the clinical/epidemiology focus is outside your formulation research and it is a step down from Associate Professor.",
-    "score": 68
-   },
-   "fit": {
-    "level": "Good",
-    "reason": "Accepts M.Pharm with experience or a Ph.D., which you have, though the project is pharmacy-practice/clinical rather than pharmaceutics."
-   },
-   "found": "2026-11-14",
-   "lastDate": "2026-11-27",
-   "notes": "Department of Pharmacy Practice & Clinical Research; temporary project post with no claim to regularisation. Check the official PDF for the email address and full subject list.",
-   "org": "NIPER S.A.S. Nagar (Mohali)",
-   "posted": "2026-11-13",
-   "posts": [
-    "Research Associate-III (1 post, project-based, Advt. No. 31/2026)"
-   ],
-   "qualification": "Post-graduate degree in a listed subject (e.g. Public Health, Statistics, Epidemiology, Life Sciences, or M.Pharm with 3 years' experience) or a Ph.D. in a listed subject. One-year engagement, co-terminus with the project.",
-   "salary": "Rs. 67,000 per month + HRA as admissible",
-   "sector": "Government",
-   "sourceUrl": "https://www.freejobalert.com/articles/niper-research-associate-iii-recruitment-2026-3081000",
-   "state": "Punjab",
-   "steps": [
-    "Download the advertisement and application form from niper.gov.in/jobs (Advt. No. 31/2026).",
-    "Pay the Rs. 500 fee by NEFT (UR/OBC; SC/ST/PwBD and women exempt) and keep the transaction proof.",
-    "Fill the form and attach self-attested copies of degrees, Ph.D. certificate, experience letters and publication list.",
-    "Send the hard copy to Prof. Dipika Bansal, NIPER, Sector-67, SAS Nagar 160062 by speed post/courier/hand.",
-    "Email a single scanned PDF of the form and attachments to the addresses in the advertisement by 27 Nov 2026."
-   ],
-   "title": "Research Associate-III (Pharmacy Practice & Clinical Research)",
-   "type": "Academic Associate"
-  },
-  {
    "id": "niper-raebareli-assistant-professor-contract-medical-devices-nov-2026",
    "applyMode": "Online (Google Form)",
    "applyUrl": "https://forms.gle/nHEz6asrWo9pv9Dm7",
@@ -4404,6 +4367,52 @@
     "Submit and follow up by email"
    ],
    "title": "Patent Professional (Biotech / Pharma)"
+  },
+  {
+   "id": "stephens-group-of-institutions-jammu-pharmacy-faculty-dec-2026",
+   "applyMode": "Email CV with cover letter (post and discipline in subject line) or submit in person at the campus",
+   "category": "academic",
+   "city": "Miran Sahib, Jammu",
+   "cvFit": {
+    "reason": "Wants M.Pharm in Chemistry, Analysis or Pharmacognosy — your M.Pharm is Pharmaceutics, though your herbal/HPTLC work may help; Associate Professor asks 8 years post-Master's and 5 teaching, you have about 7 and 3.8.",
+    "score": 55
+   },
+   "documents": [
+    "CV with cover letter",
+    "Self-attested certificates",
+    "Experience certificates",
+    "Pharmacy Council registration",
+    "Passport-size photo",
+    "NOC (serving candidates)"
+   ],
+   "fit": {
+    "level": "Low",
+    "reason": "Listed subjects are Chemistry/Analysis/Pharmacognosy, not Pharmaceutics, though your Ph.D. research touches pharmacognosy and HPLC/HPTLC analysis."
+   },
+   "found": "2026-12-05",
+   "lastDate": "2026-12-10",
+   "notes": "Pharmacy subjects listed are Pharm. Chemistry, Pharm. Analysis and Pharmacognosy — Pharmaceutics is not listed. Notification dated 18 Nov 2026.",
+   "org": "Stephens Group of Institutions",
+   "posted": "2026-12-03",
+   "posts": [
+    "Professor (Pharmacy)",
+    "Associate Professor (Pharmacy)",
+    "Assistant Professor (Pharmacy)"
+   ],
+   "qualification": "M.Pharm in Pharmaceutical Chemistry, Pharmaceutical Analysis or Pharmacognosy; valid Pharmacy Council registration. Professor: 12 years post-Master's incl. 10 years teaching; Associate Professor: 8 years post-Master's incl. 5 years teaching (Ph.D. desirable); Assistant Professor: at least 3 years teaching.",
+   "salary": "Commensurate with qualification and experience (institutional norms)",
+   "sector": "Private",
+   "sourceUrl": "https://www.facultyplus.com/faculty-vacancy-at-stephens-group-of-institutions-jammu/",
+   "state": "Jammu & Kashmir",
+   "steps": [
+    "Open the Faculty Plus notice to get the college's email address",
+    "Prepare CV and cover letter naming the post and discipline (Pharmacy – Pharmacognosy) in the subject line",
+    "Attach self-attested degrees, experience certificates, Pharmacy Council registration and a photo; add NOC if currently employed",
+    "Email before 10 Dec 2026 or submit at the Miran Sahib campus",
+    "Call 88993-87261 / 99063-86382 to confirm receipt"
+   ],
+   "title": "Professor / Associate Professor / Assistant Professor – Pharmacy",
+   "type": "Faculty"
   },
   {
    "id": "sun-pharma-medical-writer-mumbai-nov-2026",
